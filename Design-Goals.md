@@ -3,7 +3,7 @@
   * Introduces mechanics and complexity slowly
   * Should feature classic fantasy tropes that new players would recognize with D&D specific twists
   * Should not require extensive pre-game prep work from the DM
-  * Should include a set of pre-generated characters and possible backstories that might open up special relationships and opportunities during the course of the adventure
+  * Should include a set of pre-generated characters and possible backstories that could open up special relationships and opportunities during the course of the adventure
 * Takes place in the Forgotten Realms campaign setting but should assume no prior knowledge of this world. Should be trivial to port to alternative settings
   * Any references to FR specific material should be noted with details in sub-text if DMs wish to substitute alternatives
 * Adventure module that will take PCs from level 1 through 5
