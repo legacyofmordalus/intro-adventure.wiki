@@ -13,7 +13,7 @@
 Under cover of darkness, a large band of goblins infiltrates and attacks the town. The militia is activated but most of them are out of shape and out of practice. Party must jump into action to help save the day.
 
 * The party's first taste of action! Keep combats short and to the point.
-* Encounters should emphasize player freedom and free-form decision making rather than purely challenge. IE what TTRPGs do better than video games.
+* Encounters should emphasize player freedom and free-form decision making rather than purely challenge.
 * PCs are introduced to several NPCs and potential allies (or even rivals?) within town as they help them fend off the attack
 * PCs must make difficult decisions and juggle several competing priorities as the goblins threaten the inhabitants
 * Idea: rival vs. ally NPCs could be result of decisions the PCs make?
