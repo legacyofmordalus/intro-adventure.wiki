@@ -21,7 +21,7 @@ Under cover of darkness, a large band of goblins infiltrates and attacks the tow
 ### Level 2: Into the Wilderness
 
 
-The town is safe. Most of the goblins are dead but a few of them escaped back across the bridge and stole some valuables into the wilderness. The raid was just a taste. Now, for the first time, the PCs will cross the threshold from the mundane world into a darker one full of great challenges, threats, and rewards. 
+The town is safe. Most of the goblins are dead but a few of them escaped and stole some valuables into the wilderness. The raid was just a taste. Now, for the first time, the PCs will cross the threshold from the mundane world into a darker one full of great challenges, threats, and rewards. 
 
 * A couple wilderness encounters culminating in the party's first dungeon crawl through the goblin hideout. 
 * PCs will discover there are more difficult foes than goblins in the world. Will face their first non-combat challenges and earn their first bits of treasure as well.
