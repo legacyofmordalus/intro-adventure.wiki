@@ -5,7 +5,7 @@
   
   Originally built up along the southern shore of the Delimbiyr, the town's strong tradition of wood working eventually led to the construction of several large bridges that partially span the waterway. These sturdy structures facilitate the occupation of two small islands from which the town draws its name.
 
-# Adventure Outline, Goals, and Ideas
+# Outline
 
 ### Level 1: Goblin raid in town
 
