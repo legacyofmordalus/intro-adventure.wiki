@@ -7,10 +7,10 @@
 
 # Plot Outline
 
-### Level 1: Goblin raid in town
+### Level 1: Party's First Goblin Raid!
 
 
-Under cover of darkness, a large band of goblins infiltrates and attacks the town. The militia is activated but most of them are out of shape and out of practice. Party must jump into action to help save the day.
+Under cover of darkness, a large band of goblins infiltrates and attacks the town. The militia is out of shape and out of practice so the party must jump into action to help save the day.
 
 * The party's first taste of action! Keep combats short and to the point.
 * Encounters should emphasize player freedom and free-form decision making rather than purely challenge.
@@ -18,7 +18,7 @@ Under cover of darkness, a large band of goblins infiltrates and attacks the tow
 * PCs must make difficult decisions and juggle several competing priorities as the goblins threaten the inhabitants
 * Idea: rival vs. ally NPCs could be result of decisions the PCs make?
 
-### Level 2: Pursue the goblins
+### Level 2: Into the Wilderness
 
 
 The town is safe. Most of the goblins are dead but a few of them escaped back across the bridge and stole some valuables into the wilderness. The raid was just a taste. Now, for the first time, the PCs will cross the threshold from the mundane world into a darker one full of great challenges, threats, and rewards. 
@@ -28,5 +28,5 @@ The town is safe. Most of the goblins are dead but a few of them escaped back ac
 
 ### Level 3: ?
 ### Level 4: ?
-### Level 5: Final Dungeon
+### Level 5: Climactic Final Dungeon
 After much foreshadowing and buildup, the party ventures into the villain's domain in order to slay him/her
