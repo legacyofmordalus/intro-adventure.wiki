@@ -23,10 +23,9 @@
    * That doesn't mean they don't have any choices or options. In fact they definitely should! (See next section)
    * Players need some kind of main goal or quest to pursue before we give them too much freedom. Brand new players without direction can easily become murder-hobos
  * **Representative** - A player's first session is responsible for selling them on the game of D&D and the TTRPG genre. The goal is not to drop too much complexity on them while still giving them a good sense of what D&D is
-   * Should feature a few recognizable tropes. We need things that new players will recognize even if the game mechanics and rules are brand new to them.
-   * Should feature the following elements
-      * Combat - the rules of combat are more ridgid than exploration and social interaction. For this reason, new players tend to appreciate this pillar more than the other two
-      * A difficult choice with lasting consequences - D&D is an RPG. Players need choices that matter. Enough said. 
-      * A problem that can't be solved with a spell or attack - Most newer players are familiar with video games. Let's make a point to emphasize how D&D isn't one
-      * Characters - Players should meet a couple of interesting and important NPCs, friend AND foe
-      * A world that reacts to the individual PCs - Similar to #2. Character is a choice that the players make before they even sit down to play. They should feel like the world treats them differently than if they'd picked a different character.
+    * Tropes - We need things that new players will recognize even if the game mechanics and rules are brand new to them.
+    * Focused on combat - the rules of combat are more rigid than exploration and social interaction. For this reason, new players tend to appreciate this pillar more than the other two
+    * A Problem that can't be solved with a spell or attack - Most newer players are familiar with video games. Let's make a point to emphasize how D&D isn't one
+    * Choices that matter  - D&D is an RPG. Players want to feel like they leave an impact on the game world as much as it impacts them. At the least, I'd include 1 choice that will have lasting consequences through the next level or two. Possibly even beyond that. 
+    * Choices that matter (pt 2) - Don't forget that a player's character is a whole collection of choices that they've made before they even start the game. Find ways for the world to react to those choices. They should feel like they're treated differently than if they'd picked a different character.
+    * NPCs - Players should meet a couple of interesting and important personalities, friend AND foe
