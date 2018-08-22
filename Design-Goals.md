@@ -27,5 +27,5 @@
     * Focused on combat - the rules of combat are more rigid than exploration and social interaction. For this reason, new players tend to appreciate this pillar more than the other two
     * A Problem that can't be solved with a spell or attack - Most newer players are familiar with video games. Let's make a point to emphasize how D&D isn't one
     * Choices that matter  - D&D is an RPG. Players want to feel like they leave an impact on the game world as much as it impacts them. At the least, I'd include 1 choice that will have lasting consequences through the next level or two. Possibly even beyond that. 
-    * Choices that matter part 2 - Don't forget that a player's character is a whole collection of choices that they've made before they even start the game. Find ways for the world to react to those choices. They should feel like they're treated differently than if they'd picked a different character.
+    * Choices that matter part 2 - Don't forget that a player's character is a whole collection of choices that they've made before they even start the game. Find ways for the world to react to those choices. They should feel like they're treated differently than if they'd played a different character.
     * NPCs - Players should meet a couple of interesting and important personalities, friend AND foe
