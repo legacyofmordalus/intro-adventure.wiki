@@ -14,15 +14,15 @@
 
 ## Adventure Structure
 ### Level 1 should be
- * Short - Level 1 is boring. Many classes don't even get their signature ability until level 3. 
+ * **Short** - Level 1 is boring. Many classes don't even get their signature ability until level 3. 
    * Players should be able to reach level 2 in a single session's time at the most
    * Drop the players straight into the action. We'll give them some more freedom and downtime later
    * Should be fast paced with a sense of urgency. They're getting to level 2 whether they like it or not!
- * Straightforward - We're potentially dealing with an entire cast of new players. If things are too open ended they could get bored or intimidated by the structure of the game.
+ * **Straightforward** - We're potentially dealing with an entire cast of new players. If things are too open ended they could get bored or intimidated by the structure of the game.
    * Should never be any question what the PCs need to do in order to advance through the plot and reach level 2
    * That doesn't mean they don't have any choices or options. In fact they definitely should! (See next section)
    * Players need some kind of main goal or quest to pursue before we give them too much freedom. Brand new players without direction can easily become murder-hobos
- * Representative - A player's first session is responsible for selling them on the game of D&D and the TTRPG genre. The goal is not to drop too much complexity on them while still giving them a good sense of what D&D is
+ * **Representative** - A player's first session is responsible for selling them on the game of D&D and the TTRPG genre. The goal is not to drop too much complexity on them while still giving them a good sense of what D&D is
    * Should feature a few recognizable tropes. We need things that new players will recognize even if the game mechanics and rules are brand new to them.
    * Should feature the following elements
       * Combat - the rules of combat are more ridgid than exploration and social interaction. For this reason, new players tend to appreciate this pillar more than the other two
