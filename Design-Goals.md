@@ -22,7 +22,7 @@
    * Should never be any question what the PCs need to do in order to advance through the plot and reach level 2
    * That doesn't mean they don't have any choices or options. In fact they definitely should! (See next section)
    * Players need some kind of main goal or quest to pursue before we give them too much freedom. Brand new players without direction can easily become murder-hobos
- * **Representative** - A player's first session is responsible for selling them on the game of D&D and the TTRPG genre. The goal is not to drop too much complexity on them while still giving them a good sense of what D&D is
+ * **Representative** - A player's first session is responsible for selling them on the game of D&D and the TTRPG genre. The goal is to ease players into the game while still giving them a good sense of what D&D is
     * Tropes - We need things that new players will recognize even if the game mechanics and rules are brand new to them.
     * Focused on combat - the rules of combat are more rigid than exploration and social interaction. For this reason, new players tend to appreciate this pillar more than the other two
     * A Problem that can't be solved with a spell or attack - Most newer players are familiar with video games. Let's make a point to emphasize how D&D isn't one
