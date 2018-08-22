@@ -13,7 +13,7 @@
 * Should offer a solid mix of each of the 3 pillars of D&D: Exploration, Social Interaction, and Combat
 
 ## Adventure Structure
-### Level 1 should be
+### Level 1 should be...
  * **Short** - Level 1 is boring. Many classes don't even get their signature ability until level 3. 
    * Players should be able to reach level 2 in a single session's time at the most
    * Drop the players straight into the action. We'll give them some more freedom and downtime later
