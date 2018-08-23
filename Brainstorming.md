@@ -1,3 +1,5 @@
+We've been doing some brainstorming here: https://realtimeboard.com/
+
 ## Minion Ideas
   * Matt: No matter our choice in monsters, I think it's important that we emphasize their personalities and culture. If we could swap them out for another monster, they're not interesting enough.  IE if goblins is the choice, we should make sure they feel different than orcs
   * Goblins?
